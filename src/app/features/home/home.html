@@ -1,0 +1,39 @@
+<div class="container">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h2>Clinic Management System</h2>
+    <button (click)="logout()">Logout</button>
+  </nav>
+
+  <!-- Welcome Section -->
+
+  <div class="welcome">
+    <h3 >Welcome, {{ userName }} 👋</h3>
+    <p>Manage your health records and appointments easily.</p>
+  </div>
+
+  <!-- Cards Section -->
+  <div class="cards">
+
+    <div class="card">
+      <h4>📅 Book Appointment</h4>
+      <p>Schedule a visit with your doctor</p>
+      <button>Book Now</button>
+    </div>
+
+    <div class="card">
+      <h4>📋 My Appointments</h4>
+      <p>View upcoming & past visits</p>
+      <button>View</button>
+    </div>
+
+    <div class="card">
+      <h4>📄 Medical History</h4>
+      <p>Check your medical records</p>
+      <button (click)="getHistory()">View</button>
+    </div>
+
+  </div>
+
+</div>

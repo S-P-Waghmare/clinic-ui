@@ -1,0 +1,17 @@
+<h2>Patient Registration</h2>
+
+<form (ngSubmit)="register()">
+  <input type="text" placeholder="Name" [(ngModel)]="patient.name" name="name" required />
+  <input type="email" placeholder="Email" [(ngModel)]="patient.email" name="email" required />
+  <input type="password" placeholder="Password" [(ngModel)]="patient.password" name="password" required />
+  <input type="text" placeholder="Phone" [(ngModel)]="patient.phone" name="phone" />
+  <input type="date" [(ngModel)]="patient.dateOfBirth" name="dob" />
+  
+  <select [(ngModel)]="patient.gender" name="gender">
+    <option value="">Select Gender</option>
+    <option value="MALE">Male</option>
+    <option value="FEMALE">Female</option>
+  </select>
+
+  <button type="submit">Register</button>
+</form>

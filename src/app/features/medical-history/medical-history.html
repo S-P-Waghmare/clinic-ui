@@ -1,0 +1,73 @@
+<div class="history-container">
+
+  <div class="history-card">
+
+    <h2>Medical History Form 🏥</h2>
+    <!-- <p class="subtitle">Please provide your health details</p> -->
+    <p class="subtitle">{{patient_name}}</p>
+
+    <form (ngSubmit)="saveHistory()">
+<!-- patient details -->
+      <div class="form-group">
+        <label>
+          
+        </label>
+      </div>
+      <!-- Allergies -->
+      <div class="form-group">
+        <label>Do you have any allergies?</label>
+        <input type="text" [(ngModel)]="history.allergies" name="allergies" placeholder="e.g. Dust, Pollen" />
+      </div>
+
+      <!-- Past Diseases -->
+      <div class="form-group">
+        <label>Past Diseases</label>
+        <input type="text" [(ngModel)]="history.pastDiseases" name="pastDiseases" placeholder="e.g. Diabetes, Asthma" />
+      </div>
+
+      <!-- Ongoing Medications -->
+      <div class="form-group">
+        <label>Ongoing Medications</label>
+        <input type="text" [(ngModel)]="history.ongoingMedications" name="ongoingMedications" placeholder="e.g. BP tablets" />
+      </div>
+
+      <!-- Smoking -->
+      <div class="form-group">
+        <label>Do you smoke?</label>
+        <select [(ngModel)]="history.smoking" name="smoking">
+          <option value="">Select</option>
+          <option value="NO">No</option>
+          <option value="YES">Yes</option>
+        </select>
+      </div>
+
+      <!-- Alcohol -->
+      <div class="form-group">
+        <label>Do you consume alcohol?</label>
+        <select [(ngModel)]="history.alcohol" name="alcohol">
+          <option value="">Select</option>
+          <option value="NO">No</option>
+          <option value="YES">Yes</option>
+        </select>
+      </div>
+
+      <!-- Surgeries -->
+      <div class="form-group">
+        <label>Any past surgeries?</label>
+        <input type="text" [(ngModel)]="history.surgeries" name="surgeries" placeholder="Describe if any" />
+      </div>
+
+      <!-- Family History -->
+      <div class="form-group">
+        <label>Family Medical History</label>
+        <input type="text" [(ngModel)]="history.familyHistory" name="familyHistory" placeholder="e.g. Heart disease" />
+      </div>
+
+      <!-- Submit -->
+      <button type="submit" class="save-btn" *ngIf="patient_name == null">Save Medical History</button>
+
+    </form>
+
+  </div>
+
+</div>
