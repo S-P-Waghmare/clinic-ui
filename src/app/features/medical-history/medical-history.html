@@ -1,6 +1,7 @@
 <div class="history-container">
-
   <div class="history-card">
+
+  
 
     <h2>Medical History Form 🏥</h2>
     <!-- <p class="subtitle">Please provide your health details</p> -->
@@ -67,6 +68,9 @@
       <button type="submit" class="save-btn" *ngIf="patient_name == null">Save Medical History</button>
 
     </form>
+     <button class="back-home" (click)="goHome()">
+    ⬅ Back to Home
+     </button>
 
   </div>
 

@@ -4,6 +4,7 @@ import { NgModel } from '@angular/forms';
 import { FormsModule } from '@angular/forms';
 import { CommonModule } from '@angular/common';
 import { Patient } from '../../core/services/patient';
+import { Router } from '@angular/router';
 
 @Component({
   selector: 'app-medical-history',
@@ -21,7 +22,7 @@ export class MedicalHistory {
   surgeries: '',
   familyHistory: ''
 };
-constructor(private http : HttpClient, ){}
+constructor(private http : HttpClient, private router: Router, ){}
 
 patient_name : string='';
 
@@ -51,6 +52,10 @@ ngOnInit (){
 
 
 }
+
+ goHome(){
+      this.router.navigateByUrl('/')
+    }
 
 
 }
